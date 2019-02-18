@@ -23,3 +23,5 @@ Collect|Dispense the sorted buttons
 Accept the notification|Notify the user after all the input buttons are sorted
 Accept the total count|Display the total count
 
+
+## MORPHOLOGICAL CHART
