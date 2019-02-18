@@ -31,5 +31,6 @@ Accept the total count|Display the total count
 ## BLACK BOX
 ![screenshot 6](https://user-images.githubusercontent.com/47129364/52967449-1d578580-33d0-11e9-977a-1019f93e4fa9.png)
 ## GLASS BOX
-![](![screenshot 8](https://user-images.githubusercontent.com/47129364/52967452-20eb0c80-33d0-11e9-95a8-327af0af473b.png))
+![screenshot 8](https://user-images.githubusercontent.com/47129364/52967452-20eb0c80-33d0-11e9-95a8-327af0af473b.png)
 ## FUNCTIONAL TREE
+![screenshot 7](https://user-images.githubusercontent.com/47129364/52967454-22b4d000-33d0-11e9-9c37-3d11dd73f776.png)
