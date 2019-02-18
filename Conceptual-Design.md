@@ -6,7 +6,7 @@ Design a sorting machine to be used by various tailors ,designers etc that can s
 ## MAIN FUNCTIONS:
 |LIST OF MAIN FUNCTIONS|
 |-|
-|1. Input buttons|
+|1. User input|
 |2. Sort according to color|
 |3. Sort according to size|
 |4. Output|
@@ -29,7 +29,8 @@ Accept the total count|Display the total count
 ## MORPHOLOGICAL CHART
 Functions|Mean 1|Mean 2|Mean 3
 -|-|-|-
-Input|Funnel|Cylindrical tube|Robotic Arm
+Power input|-|-|-
+Storage|Funnel|Cylindrical tube|Robotic Arm
 Size sorting|Ultrasonic sensor HC-SR04|Ultrasonic sensor HY-SRF05|-
 Color sorting|IR TCS3400|IR TCS3200|IR TCS34715
 Movements|Conveyor Belt|Robotic arm|rotable disc
