@@ -27,4 +27,4 @@ Accept the total count|Display the total count
 
 
 ## MORPHOLOGICAL CHART
-![screenshot 9](https://user-images.githubusercontent.com/47129364/52966311-f21f6700-33cc-11e9-8294-4eb8388794dc.png)
+![screenshot 11](https://user-images.githubusercontent.com/47129364/52966745-0dd73d00-33ce-11e9-89ed-903f819e10d4.png)
