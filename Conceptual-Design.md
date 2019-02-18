@@ -29,7 +29,7 @@ Accept the total count|Display the total count
 ## MORPHOLOGICAL CHART
 Functions|Mean 1|Mean 2|Mean 3
 -|-|-|-
-Power input|-|-|-
+Power input|AC supply|DC supply|Solar supply
 Storage|Funnel|Cylindrical tube|Robotic Arm
 Size sorting|Ultrasonic sensor HC-SR04|Ultrasonic sensor HY-SRF05|-
 Color sorting|IR TCS3400|IR TCS3200|IR TCS34715
