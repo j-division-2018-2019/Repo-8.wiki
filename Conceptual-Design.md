@@ -28,4 +28,5 @@ Accept the total count|Display the total count
 
 ## MORPHOLOGICAL CHART
 ![screenshot 15](https://user-images.githubusercontent.com/47129364/52967196-52afa380-33cf-11e9-9e08-63b7c0ef4600.png)![screenshot 14](https://user-images.githubusercontent.com/47129364/52967199-5511fd80-33cf-11e9-9ecf-a1fb3bff7a14.png)
-## GLASS BOX
+## BLACK BOX
+![screenshot 6](https://user-images.githubusercontent.com/47129364/52967449-1d578580-33d0-11e9-977a-1019f93e4fa9.png)
