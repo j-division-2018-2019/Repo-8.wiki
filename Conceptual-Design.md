@@ -24,13 +24,8 @@ Command|Accept command
 Collect|Dispense the sorted buttons
 Accept the notification|Notify the user after all the input buttons are sorted
 Accept the total count|Display the total count
-
-
-## MORPHOLOGICAL CHART
-![screenshot 15](https://user-images.githubusercontent.com/47129364/52967196-52afa380-33cf-11e9-9e08-63b7c0ef4600.png)![screenshot 14](https://user-images.githubusercontent.com/47129364/52967199-5511fd80-33cf-11e9-9ecf-a1fb3bff7a14.png)
-## BLACK BOX
-![screenshot 6](https://user-images.githubusercontent.com/47129364/52967449-1d578580-33d0-11e9-977a-1019f93e4fa9.png)
+## FUNCTIONAL TREE![screenshot 7](https://user-images.githubusercontent.com/47129364/52967454-22b4d000-33d0-11e9-9c37-3d11dd73f776.png)
 ## GLASS BOX
 ![screenshot 8](https://user-images.githubusercontent.com/47129364/52967452-20eb0c80-33d0-11e9-95a8-327af0af473b.png)
-## FUNCTIONAL TREE
-![screenshot 7](https://user-images.githubusercontent.com/47129364/52967454-22b4d000-33d0-11e9-9c37-3d11dd73f776.png)
+## MORPHOLOGICAL CHART
+![screenshot 15](https://user-images.githubusercontent.com/47129364/52967196-52afa380-33cf-11e9-9e08-63b7c0ef4600.png)![screenshot 14](https://user-images.githubusercontent.com/47129364/52967199-5511fd80-33cf-11e9-9ecf-a1fb3bff7a14.png)
