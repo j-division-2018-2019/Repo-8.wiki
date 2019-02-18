@@ -27,4 +27,4 @@ Accept the total count|Display the total count
 
 
 ## MORPHOLOGICAL CHART
-https://github.com/j-division-2018-2019/Repo-8/files/2876584/Morphological.tree.docx
+![screenshot 9](https://user-images.githubusercontent.com/47129364/52966311-f21f6700-33cc-11e9-8294-4eb8388794dc.png)
