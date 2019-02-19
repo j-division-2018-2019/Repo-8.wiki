@@ -35,7 +35,7 @@ Accept the total count|Display the total count
 ### DESIGN 1
 ![screenshot 5](https://user-images.githubusercontent.com/47115647/52987136-02146680-3420-11e9-9fd3-f6f61f588849.png)
 ### DESIGN 2
-![screenshot 6](https://user-images.githubusercontent.com/47115647/52987138-02acfd00-3420-11e9-8671-f3a866f8379c.png)
+![screenshot 26](https://user-images.githubusercontent.com/47129364/52988977-7f8fa500-3427-11e9-9d4c-7880aad850c6.png))
 ### DESIGN 3
 ![screenshot 7](https://user-images.githubusercontent.com/47115647/52987149-08a2de00-3420-11e9-8a36-26ea86421c80.png)
 ### DESIGN 4
