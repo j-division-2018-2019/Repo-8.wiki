@@ -32,7 +32,7 @@ Accept the total count|Display the total count
 ### DESIGN 1
 ![screenshot 5](https://user-images.githubusercontent.com/47115647/52987136-02146680-3420-11e9-9fd3-f6f61f588849.png)
 ### DESIGN 2
-
+![screenshot 6](https://user-images.githubusercontent.com/47115647/52987138-02acfd00-3420-11e9-8671-f3a866f8379c.png)
 ### DESIGN 3
 
 ### DESIGN 4
