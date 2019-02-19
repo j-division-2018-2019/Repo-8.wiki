@@ -1,5 +1,5 @@
 ## PROBLEM DEFINITION:
-Design a sorting machine to be used by various tailors ,designers etc that can sort buttons of different colors and sizes  which is versatile, portable,rugged and have attractive aesthetics. The cost and weight of machine should not exceed Rs. 4000 and 3 kgs respectively and it should be built within 2 months in such a way that it may sort buttons continuously for 3 hours and place them in different containers. It must sort 15-20 buttons in 1 minute and it should also count the total number of buttons in the container and notify after completion of task.  
+Design a sorting machine to be used by various tailors ,designers etc that can sort buttons of different colors and sizes  which is versatile, portable,rugged and have attractive aesthetics. The cost and weight of machine should not exceed Rs. 4000 and 3 kgs respectively and it should be built within 2 months in such a way that it may sort buttons continuously for 3 hours and place them in different containers. It must sort 15-20 buttons in 1 minute and it should also count the total number of buttons sorted and notify after completion of task.  
 
 
 ## BLACK BOX REPRESENTATION:
