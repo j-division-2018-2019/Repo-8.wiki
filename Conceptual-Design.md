@@ -29,3 +29,6 @@ Accept the total count|Display the total count
 ![screenshot 19](https://user-images.githubusercontent.com/47129364/52972555-492f3700-33e1-11e9-8c23-93b46fcb412d.png)
 ## MORPHOLOGICAL CHART
 ![screenshot 15](https://user-images.githubusercontent.com/47129364/52967196-52afa380-33cf-11e9-9e08-63b7c0ef4600.png)![screenshot 14](https://user-images.githubusercontent.com/47129364/52967199-5511fd80-33cf-11e9-9ecf-a1fb3bff7a14.png)
+### DESIGN 1
+![](![screenshot 1](https://user-images.githubusercontent.com/47115647/52986471-b9f44480-341d-11e9-8c05-2e515e978df3.png)
+### DESIGN 2
