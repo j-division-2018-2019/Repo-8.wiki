@@ -30,9 +30,9 @@ Accept the total count|Display the total count
 ## MORPHOLOGICAL CHART
 ![screenshot 15](https://user-images.githubusercontent.com/47129364/52967196-52afa380-33cf-11e9-9e08-63b7c0ef4600.png)![screenshot 14](https://user-images.githubusercontent.com/47129364/52967199-5511fd80-33cf-11e9-9ecf-a1fb3bff7a14.png)
 ### DESIGN 1
-![](![screenshot 1](https://user-images.githubusercontent.com/47115647/52986471-b9f44480-341d-11e9-8c05-2e515e978df3.png)
+![screenshot 5](https://user-images.githubusercontent.com/47115647/52987136-02146680-3420-11e9-9fd3-f6f61f588849.png)
 ### DESIGN 2
-![](![screenshot 2](https://user-images.githubusercontent.com/47115647/52986475-bc569e80-341d-11e9-8c6d-07d50e1c80b6.png))
+
 ### DESIGN 3
-![](![screenshot 3](https://user-images.githubusercontent.com/47115647/52986481-bfea2580-341d-11e9-86ac-148705bdfacc.png)
+
 ### DESIGN 4
