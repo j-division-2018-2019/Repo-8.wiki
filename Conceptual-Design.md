@@ -36,3 +36,4 @@ Accept the total count|Display the total count
 ### DESIGN 3
 ![screenshot 7](https://user-images.githubusercontent.com/47115647/52987149-08a2de00-3420-11e9-8a36-26ea86421c80.png)
 ### DESIGN 4
+![screenshot 8](https://user-images.githubusercontent.com/47115647/52987153-0e002880-3420-11e9-85cb-1ac66f783ef0.png)
