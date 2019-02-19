@@ -25,6 +25,7 @@ Collect|Dispense the sorted buttons
 Accept the notification|Notify the user after all the input buttons are sorted
 Accept the total count|Display the total count
 ## FUNCTIONAL TREE
+![screenshot 10](https://user-images.githubusercontent.com/47115647/52987419-0c833000-3421-11e9-810f-3b9354f9bc7e.png)
 ## GLASS BOX 
 ![screenshot 19](https://user-images.githubusercontent.com/47129364/52972555-492f3700-33e1-11e9-8c23-93b46fcb412d.png)
 ## MORPHOLOGICAL CHART
