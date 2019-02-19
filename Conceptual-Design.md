@@ -9,7 +9,7 @@ Design a sorting machine to be used by various tailors ,designers etc that can s
 |1. User input|
 |2. Sort according to color|
 |3. Sort according to size|
-|4. Output|
+|4. System Output|
 
 ***
 ## USER INTERACTION SYSTEM BEHAVIOUR TABLE:
