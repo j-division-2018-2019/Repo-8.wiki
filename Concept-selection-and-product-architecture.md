@@ -25,9 +25,9 @@ total|-|-|-|-|-
 Design|Objective|Score given|Justification
 -|-|-|-
 1|Accuracy|-|-
-|Rugged|-|-
-|Portability|-|-
-|Aesthetics|-|-
+-|Rugged|-|-
+-|Portability|-|-
+-|Aesthetics|-|-
 2|Accuracy|-|-
 -|Rugged|-|-
 -|Portability|-|-
@@ -45,6 +45,7 @@ Design|Objective|Score given|Justification
 
 ## Identified List of Subsystems:
 S.No.|Subsystem 
+-|-
 1.|Storing 
 2.|Size sorting 
 3.|Color sorting
