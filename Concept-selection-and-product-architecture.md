@@ -16,17 +16,17 @@ Objective|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
 Accuracy|9|-|++|+|Datum
 Rugged|7|-|-|-|Datum
-Portability|5|0|0|0|Datum
+Portability|5|--|-|-|Datum
 Affordability|3|-|-|-|Datum
 Aesthetics|2|+|+|+|Datum
-negative score|-|-8|-7|-16|0
-positive score|-|2|22|2|0
-total|-|-6|15|-14|0
+negative score|-|-29|-15|-15|0
+positive score|-|2|20|11|0
+total|-|-27|5|-4|0
 
 ## Justification:
 Design|Objective|Score given|Justification
 -|-|-|-
-1|Accuracy|-|From a bulk input providing single button for sorting will not be easier for the inclined cylindrical tube as compared to (DESIGN 4) since there are chances of flipping.
+1|Accuracy|-1|From a bulk input providing single button for sorting will not be easier for the inclined cylindrical tube as compared to (DESIGN 4) since there are chances of flipping.
 -|Rugged|-1|
 -|Portability|-2|Because of the inclined cylindrical tube the model is not better than Model 4 in portability.
 -|Aesthetics|1|Model 4 is very simple in appearance as compared to this model.
