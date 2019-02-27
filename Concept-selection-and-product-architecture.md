@@ -4,21 +4,21 @@
 ## Weight assigned to prioritized objective:
 Objective|Weightage
 -|-
-Accuracy|-
-Rugged|-
-Portability|-
-Aesthetics|-
+Accuracy|9
+Rugged|7
+Portability|5
+Aesthetics|2
 
 
 ## Pugh Chart:
 Objective|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
-Accuracy|-|-|-|-|-
-Rugged|-|-|-|-|-
-Portability|-|-|-|-|-
-Aesthetics|-|-|-|-|-
-negative score|-|-|-|-|-
-positive score|-|-|-|-|-
+Accuracy|9|0|++|-|Datum
+Rugged|7|-|-|-|Datum
+Portability|5|0|0|0|Datum
+Aesthetics|2|+|++|+|Datum
+negative score|-|-1|-1|-2|Datum
+positive score|-|1|4|1|Datum
 total|-|-|-|-|-
 
 ## Justification:
