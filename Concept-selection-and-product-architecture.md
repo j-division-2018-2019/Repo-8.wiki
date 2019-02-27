@@ -7,35 +7,40 @@ Objective|Weightage
 Accuracy|9
 Rugged|7
 Portability|5
+Affordability|3
 Aesthetics|2
 
 
 ## Pugh Chart:
 Objective|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
-Accuracy|9|0|++|-|Datum
+Accuracy|9|-|++|+|Datum
 Rugged|7|-|-|-|Datum
 Portability|5|0|0|0|Datum
-Aesthetics|2|+|++|+|Datum
-negative score|-|-1|-1|-2|Datum
-positive score|-|1|4|1|Datum
-total|-|-|-|-|-
+Affordability|3|-|-|-|Datum
+Aesthetics|2|+|+|+|Datum
+negative score|-|-8|-7|-16|0
+positive score|-|2|22|2|0
+total|-|-6|15|-14|0
 
 ## Justification:
 Design|Objective|Score given|Justification
 -|-|-|-
-1|Accuracy|-|-
--|Rugged|-|-
--|Portability|-|-
--|Aesthetics|-|-
-2|Accuracy|-|-
--|Rugged|-|-
--|Portability|-|-
--|Aesthetics|-|-
-3|Accuracy|-|-
--|Rugged|-|-
--|Portability|-|-
--|Aesthetics|-|-
+1|Accuracy|-|From a bulk input providing single button for sorting will not be easier for the inclined cylindrical tube as compared to (DESIGN 4) since there are chances of flipping.
+-|Rugged|-1|
+-|Portability|-2|Because of the inclined cylindrical tube the model is not better than Model 4 in portability.
+-|Aesthetics|1|Model 4 is very simple in appearance as compared to this model.
+-|Affordability|-1|Model 4 does not contain any extra components other than the basic components required hence, it is cheaper.
+2|Accuracy|2|It is highly efficient to convert bulk input into single input and so to maintain accuracy in sorting.
+-|Rugged|0|
+-|Portability|-1|Model 4 is much easy to carry as compared to this model.
+-|Affordability|-1|Model 4 does not contain any extra components other than the basic components required hence, it is cheaper.
+-|Aesthetics|1|Because of the vibratory bowl this model is more attractive than model 4.
+3|Accuracy|1|The automatic turntable is able to generate single input more efficiently as compared to model 4.
+-|Rugged|-1|Model 4 would be much preferred than model 3 for rough use.
+-|Portability|-1|Because of turntable model 4 is much easy to carry as compared to this model.
+-|Affordability|-1|Model 4 does not contain any extra components other than the basic components required hence, it is cheaper.
+-|Aesthetics|1|Model 4 is very simple in appearance as compared to this model.
 4|Accuracy|-|-
 -|Rugged|-|-
 -|Portability|-|-
