@@ -70,52 +70,57 @@ Spatial interaction: Geometrical dimensions, degrees of freedom, tolerances and 
 
 ## System Interaction Details Table:
 Sub System 1:
+
 Interaction|sub system 2|sub system 3|sub system 4|sub system 5
 -|-|-|-|-
-Energy interaction||||
-Data interaction||||
-Material interaction||||
-Spatial interaction||||
+Energy interaction|-|-|-|-
+Data interaction|-|-|-|-
+Material interaction|-|-|-|-
+Spatial interaction|-|-|-|-
 
 #### Explanation:
 
 Sub System 2:
+
 Interaction|sub system 1|sub system 3|sub system 4|sub system 5
 -|-|-|-|-
-Energy interaction||||
-Data interaction||||
-Material interaction||||
-Spatial interaction||||
+Energy interaction|-|-|-|-
+Data interaction|-|-|-|-
+Material interaction|-|-|-|-
+Spatial interaction|-|-|-|-
 
 #### Explanation:
 
 Sub System 3:
+
 Interaction|sub system 1|sub system 2|sub system 4|sub system 5
 -|-|-|-|-
-Energy interaction||||
-Data interaction||||
-Material interaction||||
-Spatial interaction||||
+Energy interaction|-|-|-|-
+Data interaction|-|-|-|-
+Material interaction|-|-|-|-
+Spatial interaction|-|-|-|-
 
 #### Explanation:
 
 Sub System 4:
+
 Interaction|sub system 1|sub system 2|sub system 3|sub system 5
 -|-|-|-|-
-Energy interaction||||
-Data interaction||||
-Material interaction||||
-Spatial interaction||||
+Energy interaction|-|-|-|-
+Data interaction|-|-|-|-
+Material interaction|-|-|-|-
+Spatial interaction|-|-|-|-
 
 #### Explanation:
 
 Sub System 5:
+
 Interaction|sub system 1|sub system 2|sub system 3|sub system 4
 -|-|-|-|-
-Energy interaction||||
-Data interaction||||
-Material interaction||||
-Spatial interaction||||
+Energy interaction|-|-|-|-
+Data interaction|-|-|-|-
+Material interaction|-|-|-|-
+Spatial interaction|-|-|-|-
 
 #### Explanation:
 
