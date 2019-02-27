@@ -28,7 +28,6 @@ Accept the total count|Display the total count
 ## FUNCTIONAL TREE
 ![screenshot 28](https://user-images.githubusercontent.com/47129364/52989170-3855e400-3428-11e9-81f0-7879936ab637.png)
 ## GLASS BOX
-![screenshot 34](https://user-images.githubusercontent.com/47129364/53484092-02100880-3aa9-11e9-8598-b1f95c1f4cce.png)
 ## MORPHOLOGICAL CHART
 
 ### DESIGN 1
