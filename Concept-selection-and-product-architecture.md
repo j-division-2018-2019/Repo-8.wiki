@@ -53,8 +53,8 @@ Design|Objective|Score given|Justification
 S.No.|Subsystem 
 -|-
 1.|Storing 
-2.|Size sorting 
-3.|Color sorting
+2.|Detection
+3.|Sorting
 4.|Dispensing
 5.|Notifying and displaying count
 
@@ -73,10 +73,10 @@ Sub System 1:
 
 Interaction|sub system 2|sub system 3|sub system 4|sub system 5
 -|-|-|-|-
-Energy interaction|-|-|-|-
-Data interaction|-|-|-|-
-Material interaction|-|-|-|-
-Spatial interaction|-|-|-|-
+Energy interaction|0|0|0|0
+Data interaction|0|0|0|0
+Material interaction|1|0|0|0
+Spatial interaction|0|0|0|0
 
 #### Explanation:
 
@@ -84,10 +84,10 @@ Sub System 2:
 
 Interaction|sub system 1|sub system 3|sub system 4|sub system 5
 -|-|-|-|-
-Energy interaction|-|-|-|-
-Data interaction|-|-|-|-
-Material interaction|-|-|-|-
-Spatial interaction|-|-|-|-
+Energy interaction|0|0|0|0
+Data interaction|0|1|0|0
+Material interaction|1|1|0|0
+Spatial interaction|0|1|0|0
 
 #### Explanation:
 
@@ -95,10 +95,10 @@ Sub System 3:
 
 Interaction|sub system 1|sub system 2|sub system 4|sub system 5
 -|-|-|-|-
-Energy interaction|-|-|-|-
-Data interaction|-|-|-|-
-Material interaction|-|-|-|-
-Spatial interaction|-|-|-|-
+Energy interaction|0|0|0|0
+Data interaction|0|1|0|0
+Material interaction|0|1|1|0
+Spatial interaction|0|1|1|0
 
 #### Explanation:
 
@@ -106,10 +106,10 @@ Sub System 4:
 
 Interaction|sub system 1|sub system 2|sub system 3|sub system 5
 -|-|-|-|-
-Energy interaction|-|-|-|-
-Data interaction|-|-|-|-
-Material interaction|-|-|-|-
-Spatial interaction|-|-|-|-
+Energy interaction|0|0|0|0
+Data interaction|0|0|0|0
+Material interaction|0|0|1|1
+Spatial interaction|0|0|1|0
 
 #### Explanation:
 
@@ -117,10 +117,10 @@ Sub System 5:
 
 Interaction|sub system 1|sub system 2|sub system 3|sub system 4
 -|-|-|-|-
-Energy interaction|-|-|-|-
-Data interaction|-|-|-|-
-Material interaction|-|-|-|-
-Spatial interaction|-|-|-|-
+Energy interaction|0|0|0|0
+Data interaction|0|0|0|0
+Material interaction|0|0|0|1
+Spatial interaction|0|0|0|0
 
 #### Explanation:
 
