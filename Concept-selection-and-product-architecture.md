@@ -15,29 +15,29 @@ Aesthetics|2
 Objective|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
 Accuracy|9|-|++|+|Datum
-Rugged|7|-|-|-|Datum
+Rugged|7|0|0|0|Datum
 Portability|5|--|-|-|Datum
 Affordability|3|-|-|-|Datum
 Aesthetics|2|+|+|+|Datum
-negative score|-|-29|-15|-15|0
+negative score|-|-22|-8|-8|0
 positive score|-|2|20|11|0
-total|-|-27|5|-4|0
+total|-|-20|18|3|0
 
 ## Justification:
 Design|Objective|Score given|Justification
 -|-|-|-
 1|Accuracy|-1|From a bulk input providing single button for sorting will not be easier for the inclined cylindrical tube as compared to model 4 since there are chances of flipping.
--|Rugged|-1|
+-|Rugged|0|Not comparable to model 4.
 -|Portability|-2|Because of the inclined cylindrical tube the model is not better than Model 4 in portability.
 -|Aesthetics|1|Model 4 is very simple in appearance as compared to this model.
 -|Affordability|-1|Model 4 does not contain any extra components other than the basic components required hence, it is cheaper.
 2|Accuracy|2|It is highly efficient to convert bulk input into single input and so to maintain accuracy in sorting.
--|Rugged|0|
+-|Rugged|0|Not comparable to model 4.
 -|Portability|-1|Model 4 is much easy to carry as compared to this model.
 -|Affordability|-1|Model 4 does not contain any extra components other than the basic components required hence, it is cheaper.
 -|Aesthetics|1|Because of the vibratory bowl this model is more attractive than model 4.
 3|Accuracy|1|The automatic turntable is able to generate single input more efficiently as compared to model 4.
--|Rugged|-1|Model 4 would be much preferred than model 3 for rough use.
+-|Rugged|0|Not comparable to model 4.
 -|Portability|-1|Because of turntable model 4 is much easy to carry as compared to this model.
 -|Affordability|-1|Model 4 does not contain any extra components other than the basic components required hence, it is cheaper.
 -|Aesthetics|1|Model 4 is very simple in appearance as compared to this model.
