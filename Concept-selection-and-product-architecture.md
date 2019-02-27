@@ -26,7 +26,7 @@ total|-|-27|5|-4|0
 ## Justification:
 Design|Objective|Score given|Justification
 -|-|-|-
-1|Accuracy|-1|From a bulk input providing single button for sorting will not be easier for the inclined cylindrical tube as compared to (DESIGN 4) since there are chances of flipping.
+1|Accuracy|-1|From a bulk input providing single button for sorting will not be easier for the inclined cylindrical tube as compared to model 4 since there are chances of flipping.
 -|Rugged|-1|
 -|Portability|-2|Because of the inclined cylindrical tube the model is not better than Model 4 in portability.
 -|Aesthetics|1|Model 4 is very simple in appearance as compared to this model.
