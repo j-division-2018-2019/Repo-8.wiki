@@ -76,7 +76,7 @@ Interaction|sub system 2|sub system 3|sub system 4|sub system 5
 Energy interaction|0|0|0|0
 Data interaction|0|0|0|0
 Material interaction|1|0|0|0
-Spatial interaction|0|0|0|0
+Spatial interaction|1|0|0|0
 
 #### Explanation:
 
