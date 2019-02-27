@@ -96,7 +96,7 @@ Sub System 3:
 Interaction|sub system 1|sub system 2|sub system 4|sub system 5
 -|-|-|-|-
 Energy interaction|0|0|0|0
-Data interaction|0|1|0|0
+Data interaction|0|1|1|0
 Material interaction|0|1|1|0
 Spatial interaction|0|1|1|0
 
@@ -107,7 +107,7 @@ Sub System 4:
 Interaction|sub system 1|sub system 2|sub system 3|sub system 5
 -|-|-|-|-
 Energy interaction|0|0|0|0
-Data interaction|0|0|0|0
+Data interaction|0|0|1|1
 Material interaction|0|0|1|1
 Spatial interaction|0|0|1|0
 
@@ -118,7 +118,7 @@ Sub System 5:
 Interaction|sub system 1|sub system 2|sub system 3|sub system 4
 -|-|-|-|-
 Energy interaction|0|0|0|0
-Data interaction|0|0|0|0
+Data interaction|0|0|0|1
 Material interaction|0|0|0|1
 Spatial interaction|0|0|0|0
 
