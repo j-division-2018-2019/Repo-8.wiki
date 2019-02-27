@@ -41,10 +41,11 @@ Design|Objective|Score given|Justification
 -|Portability|-1|Because of turntable model 4 is much easy to carry as compared to this model.
 -|Affordability|-1|Model 4 does not contain any extra components other than the basic components required hence, it is cheaper.
 -|Aesthetics|1|Model 4 is very simple in appearance as compared to this model.
-4|Accuracy|-|-
--|Rugged|-|-
--|Portability|-|-
--|Aesthetics|-|-
+4|Accuracy|0|Datum
+-|Rugged|0|Datum
+-|Portability|0|Datum
+-|Affordability|0|Datum
+-|Aesthetics|0|Datum
 
 ## Selected Design:
 
@@ -57,8 +58,64 @@ S.No.|Subsystem
 4.|Dispensing
 5.|Notifying and displaying count
 
+
+## Interaction Details:
+Material interaction: Solids,liquids, and gases that flow from one subsystem to the next.
+
+Energy interaction: Energies that must be transmitted or shielded between sub systems.
+
+Data interaction: Signals(tactile, acoustic, electrical, visual, etc.) that must be processed from one subsystem to the next.
+
+Spatial interaction: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
+
 ## System Interaction Details Table:
+Sub System 1:
+Interaction|sub system 2|sub system 3|sub system 4|sub system 5
+-|-|-|-|-
+Energy interaction||||
+Data interaction||||
+Material interaction||||
+Spatial interaction||||
 
-###### (datum chart)
+#### Explanation:
 
-## Components Hierarchy:
+Sub System 2:
+Interaction|sub system 1|sub system 3|sub system 4|sub system 5
+-|-|-|-|-
+Energy interaction||||
+Data interaction||||
+Material interaction||||
+Spatial interaction||||
+
+#### Explanation:
+
+Sub System 3:
+Interaction|sub system 1|sub system 2|sub system 4|sub system 5
+-|-|-|-|-
+Energy interaction||||
+Data interaction||||
+Material interaction||||
+Spatial interaction||||
+
+#### Explanation:
+
+Sub System 4:
+Interaction|sub system 1|sub system 2|sub system 3|sub system 5
+-|-|-|-|-
+Energy interaction||||
+Data interaction||||
+Material interaction||||
+Spatial interaction||||
+
+#### Explanation:
+
+Sub System 5:
+Interaction|sub system 1|sub system 2|sub system 3|sub system 4
+-|-|-|-|-
+Energy interaction||||
+Data interaction||||
+Material interaction||||
+Spatial interaction||||
+
+#### Explanation:
+
