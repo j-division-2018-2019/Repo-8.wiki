@@ -51,12 +51,12 @@ Design|Objective|Score given|Justification
 ## Selected Design:
 
 ## Identified List of Subsystems:
-S.No.|Subsystem 
--|-
-1.|Storing 
-2.|Color sorting
-3.|Size Sorting
-4.|System output
+S.No.|Subsystem|Owner
+-|-|-
+1.|Storing |Kiran|
+2.|Color sorting|Karnika|
+3.|Size Sorting|Neha|
+4.|System output|Mahesh|
 
 
 
