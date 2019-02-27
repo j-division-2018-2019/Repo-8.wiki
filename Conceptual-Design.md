@@ -30,7 +30,6 @@ Accept the total count|Display the total count
 ## GLASS BOX
 ## MORPHOLOGICAL CHART
 ![screenshot 39](https://user-images.githubusercontent.com/47129364/53484602-36d08f80-3aaa-11e9-9ad7-9a36e2bd0fd6.png)
-![screenshot 40](https://user-images.githubusercontent.com/47129364/53484605-389a5300-3aaa-11e9-8cba-8a7423819de6.png)
 
 ### DESIGN 1
 ![1](https://user-images.githubusercontent.com/47129364/53484905-ec034780-3aaa-11e9-9a5c-3593a55b63a7.jpg)
