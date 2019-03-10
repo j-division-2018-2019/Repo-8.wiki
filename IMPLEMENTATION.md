@@ -1,0 +1,28 @@
+## 3D MODEL OF THE SUBSYSTEMS:
+#### Subsystem 1:
+
+#### Subsystem 2:
+
+#### Subsystem 3:
+
+#### Subsystem 4:
+
+## BILL OF MATERIALS:
+#### Subsystem 1:
+SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
+-|-|-|-|-|-
+1|Vibratory feeder|Acrylic sheet|consist of circular layers(2cm width and 1 cm height)|1|-
+2|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|-
+
+#### Subsystem 2:
+SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
+-|-|-|-|-|-
+1|conveyor belt|crepe bandage|Bandage of length 18 cm required|1|-
+2|Stand for sensor|cardboard|-|1|-
+3|movable arm|cardboard|-|1|-
+
+#### Subsystem 3:
+SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
+-|-|-|-|-|-
+1|Slits with different sized holes|cardboard|8 cm length 0.5 cm thickness with separation of 1 cm between the holes|2|-
+2|-|-|-|-|-
