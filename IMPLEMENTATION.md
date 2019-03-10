@@ -27,7 +27,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 -|-|-|-|-|-
 1|Slits with different sized holes|cardboard|8 cm length 0.5 cm thickness with separation of 1 cm between the holes|2|cutting
 2|collector|plastic|frustum shaped bowls|4|-
-3|spring slits|spring and thin cardboard|-|-
+3|spring slits|spring and thin cardboard|2|-
 
 #### Subsystem 4:
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
