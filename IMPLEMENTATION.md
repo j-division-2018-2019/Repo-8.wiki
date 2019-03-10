@@ -1,6 +1,6 @@
 ## 3D MODEL OF THE SUBSYSTEMS:
 #### Subsystem 1:
-
+![Screenshot (50)](https://user-images.githubusercontent.com/47129364/54087605-7b95d980-437a-11e9-8748-812219cfe33f.png)
 #### Subsystem 2:
 
 #### Subsystem 3:
