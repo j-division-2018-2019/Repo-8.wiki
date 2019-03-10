@@ -12,7 +12,8 @@
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1|Vibratory feeder|Acrylic sheet|consist of circular layers(2cm width and 1 cm height)|1|-
-2|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|-
+2|Stand|-|-|-|-
+3|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|-
 
 #### Subsystem 2:
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
@@ -25,4 +26,12 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1|Slits with different sized holes|cardboard|8 cm length 0.5 cm thickness with separation of 1 cm between the holes|2|-
-2|-|-|-|-|-
+2|collector|plastic|frustum shaped bowls|4|-
+3|spring slits|spring and thin cardboard|-|-
+
+#### Subsystem 4:
+SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
+-|-|-|-|-|-
+1|LED|LED|orange LED RGB|4|-
+2|
+
