@@ -15,6 +15,9 @@
                 NO FLOWCHART
 #### Subsystem 4:
 
+## CIRCUIT DIAGRAM OF SUB-SYSTEM
+
+
 ## BILL OF MATERIALS:
 #### Subsystem 1:
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
