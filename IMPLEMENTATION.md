@@ -10,11 +10,11 @@
 #### Subsystem 1: 
                 NO FLOWCHART
 #### Subsystem 2:
-![](![987](https://user-images.githubusercontent.com/47129364/54120422-a7b66680-441d-11e9-97e0-c332adae7af9.png))
+![987](https://user-images.githubusercontent.com/47129364/54120422-a7b66680-441d-11e9-97e0-c332adae7af9.png)
 #### Subsystem 3:
                 NO FLOWCHART
 #### Subsystem 4:
-
+![789](https://user-images.githubusercontent.com/47129364/54120429-ab49ed80-441d-11e9-9dce-794218f95adf.png)
 ## CIRCUIT DIAGRAM OF SUB-SYSTEM
 
 
