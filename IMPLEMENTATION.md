@@ -22,7 +22,7 @@
 #### Subsystem 1:
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
-1|Vibratory feeder|Acrylic sheet|consist of 3 spiral layers(2cm width and 1 cm height). The total height of bowl would be approx 30cm|1|cutting
+1|Vibratory feeder|Rubber|consist of 3 spiral layers(2cm width and 1 cm height). The total height of bowl would be approx 30cm|1|cutting
 2|Stand|-|-|-|-
 3|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|cutting
 
