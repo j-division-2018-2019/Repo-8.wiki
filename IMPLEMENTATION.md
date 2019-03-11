@@ -12,7 +12,12 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 
 ## Subsystem 2:
 
-#### 3D MODEL:![Screenshot (173)](https://user-images.githubusercontent.com/47131172/54143065-0e07ad00-444f-11e9-8a8a-a69a7cfa09bd.png)
+#### 3D MODEL:![Screenshot (175)](https://user-images.githubusercontent.com/47131172/54143359-af8efe80-444f-11e9-9395-4ce8d649f4be.png)
+
+![Screenshot (173)](https://user-images.githubusercontent.com/47131172/54143065-0e07ad00-444f-11e9-8a8a-a69a7cfa09bd.png)
+
+![Screenshot (179)](https://user-images.githubusercontent.com/47131172/54144218-44462c00-4451-11e9-891e-face0a175cef.png)
+
 
 #### FLOWCHART:
 ![987](https://user-images.githubusercontent.com/47129364/54120422-a7b66680-441d-11e9-97e0-c332adae7af9.png)
