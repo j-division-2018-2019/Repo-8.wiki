@@ -55,8 +55,8 @@ S.No.|Subsystem|Owner
 -|-|-
 1.|Storing |Kiran|
 2.|Color sorting|Karnika|
-3.|Size Sorting|Neha|
-4.|System output|Mahesh|
+3.|Size Sorting|Mahesh|
+4.|System output|Neha|
 
 
 
