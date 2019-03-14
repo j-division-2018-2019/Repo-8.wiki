@@ -25,9 +25,18 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 #### BILL OF MATERIALS:
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
-1|conveyor belt|crepe bandage|Bandage of length 18 cm required|1|-
-2|Stand for sensor|cardboard|-|1|cutting and pasting
-3|movable arm|cardboard|-|1|cutting and pasting
+1|Conveyor belt|crepe bandage|Bandage of length 18 cm required|1|-
+2|Conveyor stand||-|-|-
+3|dc geared motor|-|12V,60 rpm|1|-
+4|Micro controller|Arduino mega|AT2560|1|-
+5|RGB sensor|-|senses color like red, blue and green|1|-
+6|Relay|-|supplies required power to dc motor and two channel relay|1|-
+7|Stand for sensor|cardboard|-|1|cutting and pasting
+8|Movable arm|cardboard|-|1|cutting and pasting
+9|Stepper motor|-|-|1|-
+10|Nuts|-|-|-|-
+11|Bolts|-|-|-|-
+
 
 
 
