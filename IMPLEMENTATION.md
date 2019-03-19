@@ -13,8 +13,8 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 5|spiral tracks|acrylic sheet|-|-|-
 6|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|cutting
 7|cover|acrylic sheet|-|-|-
-8|nuts|-|3mm|10|-
-9|bolts|-|3mm|14|-
+8|nuts|-|3mm*0.5mm|15|-
+9|bolts|-|3mm*0.5mm|10|-
 
 ## Subsystem 2:
 
@@ -32,16 +32,16 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1|Conveyor belt|crepe bandage|Bandage of length 18 cm required|1|-
-2|Conveyor stand||-|-|-
+2|Conveyor stand|plastic|height=20cm|1|-
 3|dc geared motor|-|12V,60 rpm|1|-
 4|Micro controller|Arduino mega|AT2560|1|-
 5|RGB sensor|-|senses color like red, blue and green|1|-
 6|Relay|-|supplies required power to dc motor and two channel relay|1|-
-7|Stand for sensor|cardboard|-|1|cutting and pasting
+7|Stand for sensor|cardboard|height=25cm|1|cutting and pasting
 8|Movable arm|cardboard|-|1|cutting and pasting
 9|Stepper motor|-|-|1|-
-10|Nuts|-|-|-|-
-11|Bolts|-|-|-|-
+10|Nuts|-|3mm*0.5mm|24|-
+11|Bolts|-|3mm*0.5mm|7|-
 
 
 
@@ -53,9 +53,9 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 #### BILL OF MATERIALS:
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
-1|Slits with different sized holes|cardboard|8 cm length 0.5 cm thickness with separation of 1 cm between the holes|2|cutting
+1|Slots with different sized holes|cardboard|8 cm length 0.5 cm thickness with separation of 1 cm between the holes|2|cutting
 2|collector|plastic|frustum shaped bowls|4|-
-3|spring slits|spring and thin cardboard|2|-
+3|spring slits|spring of length=4cm and thin cardboard length=2cm|2|-
 
 ## Subsystem 4:
 
