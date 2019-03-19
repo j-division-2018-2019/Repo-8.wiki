@@ -75,7 +75,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 
 
 ## CIRCUIT DIAGRAM OF SUB-SYSTEM
-
+[Screenshot (72)](https://user-images.githubusercontent.com/47129364/54578972-88c06180-4a27-11e9-97b6-2e2321a172f6.png)
 
 
 
