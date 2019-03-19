@@ -9,12 +9,12 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 1|Vibratory bowl|plastic|The total height of bowl would be approx 30cm|1|cutting
 2|circular disc|cardboard|radius=18cm ; thickness=2cm|2|cutting
 3|dc geared motor|-|12 V |1|-
-4|springs|-|length 10cm|4|-
+4|springs|-|length 4cm|4|-
 5|spiral tracks|acrylic sheet|-|-|-
 6|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|cutting
 7|cover|acrylic sheet|-|-|-
-8|nuts|-|-|-|-
-9|bolts|-|-|-|-
+8|nuts|-|3mm|10|-
+9|bolts|-|3mm|14|-
 
 ## Subsystem 2:
 
