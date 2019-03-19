@@ -56,12 +56,10 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1|Slots with different sized holes|cardboard|10 cm length 0.5 cm thickness with separation of 3 cm between the holes|2|cutting
-2|collector|plastic|frustum shaped glasses|4|-
-3|spring slits|spring of length=4cm and thin cardboard length=2cm|2|-
+2|spring slits|spring of length=4cm and thin cardboard length=2cm|2|-
 
 ## Subsystem 4:
 
-#### 3D MODEL:
 
 #### FLOWCHART:
 ![789](https://user-images.githubusercontent.com/47129364/54120429-ab49ed80-441d-11e9-9dce-794218f95adf.png)
@@ -70,7 +68,8 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1|LED|LED|orange LED RGB|4|-
-2|RGB sensor|-|senses color like red, blue and green|4|-
+2|collector|plastic|frustum shaped glasses|4|-
+3|IR sensor|-|senses each button and generate a count|4|-
 
 
 
