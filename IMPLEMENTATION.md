@@ -14,7 +14,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 6|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|cutting
 7|cover|acrylic sheet|-|-|-
 8|nuts|-|3mm*0.5mm|15|-
-9|bolts|-|3mm*0.5mm|10|-
+9|bolts|-|M3|10|-
 
 ## Subsystem 2:
 
@@ -41,7 +41,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 8|Movable arm|cardboard|-|1|cutting and pasting
 9|Stepper motor|-|-|1|-
 10|Nuts|-|3mm*0.5mm|24|-
-11|Bolts|-|3mm*0.5mm|7|-
+11|Bolts|-|M3|7|-
 
 
 
