@@ -15,6 +15,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 7|cover|acrylic sheet|-|-|-
 8|nuts|-|3mm*0.5mm|15|-
 9|bolts|-|M3*0.5mm|10|-
+10|jumper wires|-|-|-|-
 
 ## Subsystem 2:
 
@@ -40,8 +41,9 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 7|Stand for sensor|cardboard|height=25cm|1|cutting and pasting
 8|Movable arm|cardboard|-|1|cutting and pasting
 9|Stepper motor|-|-|1|-
-10|Nuts|-|3mm*0.5mm|24|-
-11|Bolts|-|M3*0.5mm|7|-
+10|jumper wires|-|-|-|-
+11|Nuts|-|3mm*0.5mm|24|-
+12|Bolts|-|M3*0.5mm|7|-
 
 
 
@@ -68,6 +70,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
 1|LED|LED|orange LED RGB|4|-
+2|RGB sensor|-|senses color like red, blue and green|4|-
 
 
 
