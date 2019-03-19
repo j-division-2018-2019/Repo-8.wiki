@@ -15,7 +15,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 7|cover|acrylic sheet|-|-|-
 8|nuts|-|3mm*0.5mm|15|-
 9|bolts|-|M3*0.5mm|10|-
-10|jumper wires|-|-|-|-
+10|jumper wires|-|-|5|-
 
 ## Subsystem 2:
 
@@ -34,7 +34,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 -|-|-|-|-|-
 1|Conveyor belt|crepe bandage|Bandage of length 18 cm required|1|-
 2|Conveyor stand|plastic|height=20cm|1|-
-3|dc geared motor|-|12V,60 rpm|1|-
+3|servo motor|-|5V,60 rpm|1|-
 4|Micro controller|Arduino mega|AT2560|1|-
 5|RGB sensor|-|senses color like red, blue and green|1|-
 6|Relay|-|supplies required power to dc motor and two channel relay|1|-
@@ -70,7 +70,7 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 1|LED|LED|orange LED RGB|4|-
 2|collector|plastic|frustum shaped glasses|4|-
 3|IR sensor|-|senses each button and generate a count|4|-
-
+4|jumper wires|-|-|12|-
 
 
 
