@@ -6,7 +6,7 @@
 #### BILL OF MATERIALS:
 SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
 -|-|-|-|-|-
-1|Vibratory bowl|plastic|The total height of bowl would be approx 30cm|1|cutting
+1|Vibratory bowl|plastic|The total height of bowl would be approx 20cm|1|cutting
 2|circular disc|cardboard|radius=18cm ; thickness=2cm|2|cutting
 3|dc geared motor|-|12 V |1|-
 4|springs|-|length 4cm|4|-
