@@ -17,4 +17,8 @@ Spatial interaction|-
 
 
 ### BILL OF MATERIALS
+S.No.|Name of consumable|Specifications and quantity
+1|Slits|length of central part containing holes:____,length of legs:______  (*2)
+2|Base|cardboard_______
+
 
