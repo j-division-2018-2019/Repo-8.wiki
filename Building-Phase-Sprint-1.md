@@ -37,6 +37,7 @@ Spatial interaction|-
 
 ### BILL OF MATERIALS
 S.No.|Name of consumable|Specifications and Quantity
+-|-|-
 1|Plastic bowl|diameter:____,height:____  (*1)
 2|Acrylic disc|diameter:_____,angle of sector cut:_____,thickness:3mm  (*1)
 3|Foam disc|diameter:____,diameter of holes:_____  (*1)
