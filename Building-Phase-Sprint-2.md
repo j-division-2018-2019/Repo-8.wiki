@@ -20,5 +20,10 @@ S.No.|Name of consumable|Specifications and quantity
 -|-|-
 1|DC motor|30 rpm  (*1)
 2|Stand|acrylic sheet(6 mm) (*4)
-3|
+3|servo motor|5V,60 rpm  (*1)
+4|belt|-
+5|Micro controller|Arduino mega AT2560  (*1)
+6|RGB sensor|senses color like red, blue and green  (*1)
+7|Stand for sensor|foam sheet (4mm) height=25cm  (*1)
+8|Relay|supplies required power to dc motor and two channel relay  (*1)
 
