@@ -16,4 +16,9 @@ Spatial interaction|-
 
 
 ### BILL OF MATERIALS
+S.No.|Name of consumable|Specifications and quantity
+-|-|-
+1|DC motor|30 rpm  (*1)
+2|Stand|acrylic sheet(6 mm) (*4)
+3|
 
