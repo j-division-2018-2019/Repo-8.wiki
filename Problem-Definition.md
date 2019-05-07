@@ -22,11 +22,11 @@ S.No.|QUESTIONS SUCH AS|ANSWERS|Category
 10.|What can be the approximate weight of the machine? |3kgs|Constraint
 11.|How much time are we given to build this model?|2 months|Constraint
 12.|How many buttons can be sorted in 1 minute?|20-25|Constraint
-13.|What should be the minimum time limit for which the machine will work continuously|Constraints
-14.|What will be the basis of sorting?|Sorting will be done on the basis of colour and size|Function
-l5.|Should the sorted objects be placed in different containers?|Yes|Function
-16.|Is the machine expected to have an indication after completion of task?|Yes it should notify after sorting 20 button|Function
-17.|Is the machine expected to total number of count number of buttons in the container?|Yes it should count|Function
+13.|What will be the basis of sorting?|Sorting will be done on the basis of colour and size|Function
+l4.|Should the sorted objects be placed in different containers?|Yes|Function
+15.|Is the machine capable of generating bulk input into single input?|Yes|Function
+16.|Is the machine expected to sort buttons of different color?|Yes|Function
+17.|Is the machine expected to sort buttons of different size ?|Yes|Function
 
 
 
