@@ -4,19 +4,14 @@
 ![Screenshot (50)](https://user-images.githubusercontent.com/47129364/54087605-7b95d980-437a-11e9-8748-812219cfe33f.png)
 
 #### BILL OF MATERIALS:
-SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
--|-|-|-|-|-
-1|Vibratory bowl|plastic|The total height of bowl would be approx 20cm|1|cutting
-2|circular disc|cardboard|radius=18cm ; thickness=2cm|2|cutting
-3|dc geared motor|-|12 V |1|-
-4|springs|-|length 4cm|4|-
-5|spiral tracks|acrylic sheet|-|-|-
-6|Single output slot|acrylic sheet|it is the continued uppermost layer of vibratory feeder(2cm length 1cm width)|1|cutting
-7|cover|acrylic sheet|-|-|-
-8|nuts|-|3mm*0.5mm|15|-
-9|bolts|-|M3*0.5mm|10|-
-10|jumper wires|-|-|5|-
-
+S.No.|Name of consumable|Specifications and Quantity
+-|-|-
+1|Plastic bowl|diameter:____,height:____  (*1)
+2|Acrylic disc|diameter:_____,angle of sector cut:_____,thickness:3mm  (*1)
+3|Foam disc|diameter:____,diameter of holes:_____  (*1)
+4|Arm|acrylic sheet(6 mm),length:____  (*1)
+5|Stand|cardboard() length:_____ (*1)
+6|dc motor|60 rpm (*1)
 ## Subsystem 2:
 
 #### 3D MODEL:![Screenshot (175)](https://user-images.githubusercontent.com/47131172/54143359-af8efe80-444f-11e9-9395-4ce8d649f4be.png)
@@ -30,21 +25,18 @@ SI.No.|Part Name|Material with which the part is made of|Description about part|
 ![987](https://user-images.githubusercontent.com/47129364/54120422-a7b66680-441d-11e9-97e0-c332adae7af9.png)
 
 #### BILL OF MATERIALS:
-SI.No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication process if needed
--|-|-|-|-|-
-1|Conveyor belt|crepe bandage|Bandage of length 18 cm required|1|-
-2|Conveyor stand|plastic|height=20cm|1|-
-3|servo motor|-|5V,60 rpm|1|-
-4|Micro controller|Arduino mega|AT2560|1|-
-5|RGB sensor|-|senses color like red, blue and green|1|-
-6|Relay|-|supplies required power to dc motor and two channel relay|1|-
-7|Stand for sensor|cardboard|height=25cm|1|cutting and pasting
-8|Movable arm|cardboard|-|1|cutting and pasting
-9|Stepper motor|-|-|1|-
-10|jumper wires|-|-|-|-
-11|Nuts|-|3mm*0.5mm|24|-
-12|Bolts|-|M3*0.5mm|7|-
-
+S.No.|Name of consumable|Specifications and quantity
+-|-|-
+1|DC motor|30 rpm  (*1)
+2|Stand|[vertical]acrylic sheet(6 mm) (*4),[horizontal]acrylic sheet(6 mm) (*2)
+3|servo motor|5V,60 rpm  (*1)
+4|belt|-
+5|Micro controller|Arduino mega AT2560  (*1)
+6|RGB sensor|senses color like red, blue and green  (*1)
+7|Stand for sensor|foam sheet (4mm) height=25cm  (*1)
+8|Motor driver|supplies required power to dc motor and control the speed  (*1)
+9|Base|foamsheet (4mm) height____
+10|-|-
 
 
 
