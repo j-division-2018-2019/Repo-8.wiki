@@ -59,25 +59,24 @@ S.No.|CONSTRAINTS
 2.|The diameter of the buttons should be minimum 1cm
 3.|The weight of the machine should not exceed 3kg
 4.|The machine should be built within 2 months
-5.|The machine should continuously sort objects for 3 hours 
-6.|Machine should sort 15-20 buttons in 1 minute
+5.|Machine should sort approx buttons in 1 minute
 
 ## VERSION 1.2
-Design a button sorting machine to be used by various tailors ,designers etc that can sort buttons of different colors and sizes  which is versatile, portable,rugged and have attractive aesthetics. The cost and weight of machine should not exceed Rs. 4000 and 3 kgs respectively and it should be built within 2 months in such a way that it may sort objects continuously for 3 hours and can sort 15-20 buttons in 1 min
+Design a button sorting machine to be used by various tailors ,designers etc that can sort buttons of different colors and sizes  which is versatile, portable,rugged and have attractive aesthetics. The cost and weight of machine should not exceed Rs. 4000 and 3 kgs respectively and it should be built within 2 months in such a way that it may sort approx 10 buttons in 1 min.
 
 ***
 
 ### LIST OF DESIGN FUNCTIONS
 S.No.|FUNCTIONS
 -|-
-1|Machine should detect color and size of buttons and sort it accordingly
-2|Machine should notify after the completion of task
+1|Machine should detect color of buttons and sort it accordingly
+2|Machine should detect size of buttons and sort it accordingly
 3|Machine should place the sorted objects in different containers
-4|Machine should count the number of buttons sorted in each container
+4|Machine should generate single input from bulk input
 ***
 
 
 ## VERSION 1.3
-Design a sorting machine to be used by various tailors ,designers etc that can sort buttons of different colors and sizes  which is versatile, portable,rugged and have attractive aesthetics. The cost and weight of machine should not exceed Rs. 4000 and 3 kgs respectively and it should be built within 2 months in such a way that it may sort buttons continuously for 3 hours and place them in different containers. It must sort 15-20 buttons in 1 minute and it should also count the total number of buttons in the container and notify after completion of task.  
+Design a sorting machine to be used by various tailors ,designers etc that can sort buttons of different colors and sizes  which is versatile, portable,rugged and have attractive aesthetics. The cost and weight of machine should not exceed Rs. 4000 and 3 kgs respectively and it should be built within 2 months in such a way that it may sort buttons and place them in different containers. It must sort 10 buttons in 1 minute.
 
 
