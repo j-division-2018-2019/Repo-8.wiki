@@ -53,10 +53,10 @@ Design|Objective|Score given|Justification
 ## Identified List of Subsystems:
 S.No.|Subsystem|Owner
 -|-|-
-1.|Storing |Kiran|
-2.|Color sorting|Karnika|
+1.|Storing |Kiran,Karnika|
+2.|Color sorting|Neha|
 3.|Size Sorting|Mahesh|
-4.|System output|Neha|
+
 
 
 
@@ -72,39 +72,32 @@ Spatial interaction: Geometrical dimensions, degrees of freedom, tolerances and 
 ## System Interaction Details Table:
 Sub System 1:
 
-Interaction|sub system 2|sub system 3|sub system 4
--|-|-|-
-Energy interaction|0|0|0
-Data interaction|1|0|0
-Material interaction|1|0|0
-Spatial interaction|1|0|0
+Interaction|sub system 2|sub system 3
+-|-|-
+Energy interaction|0|0
+Data interaction|1|0
+Material interaction|1|0
+Spatial interaction|1|0
 
 Sub System 2:
 
-Interaction|sub system 1|sub system 3|sub system 4
--|-|-|-
-Energy interaction|0|0|0
-Data interaction|1|1|0
-Material interaction|1|1|0
-Spatial interaction|1|1|0
+Interaction|sub system 1|sub system 3
+-|-|-
+Energy interaction|0|0
+Data interaction|1|1
+Material interaction|1|1
+Spatial interaction|1|1
 
 Sub System 3:
 
-Interaction|sub system 1|sub system 2|sub system 4
--|-|-|-
-Energy interaction|0|0|0
-Data interaction|0|1|1|1
-Material interaction|0|1|1
-Spatial interaction|0|1|1|
+Interaction|sub system 1|sub system 2
+-|-|-
+Energy interaction|0|0
+Data interaction|0|1
+Material interaction|0|1
+Spatial interaction|0|1
 
-Sub System 4:
 
-Interaction|sub system 1|sub system 2|sub system 3
--|-|-|-
-Energy interaction|0|0|0
-Data interaction|0|0|1
-Material interaction|0|0|1
-Spatial interaction|0|0|1
 
 
 
