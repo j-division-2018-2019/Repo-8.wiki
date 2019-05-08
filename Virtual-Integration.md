@@ -2,7 +2,6 @@
 
 
 ## FLOWCHART OF ENTIRE SUBSYSTEM
-![987](https://user-images.githubusercontent.com/47129364/57355339-6b885380-718b-11e9-8d38-e221965d835d.png)
 ![789](https://user-images.githubusercontent.com/47129364/57355330-688d6300-718b-11e9-9135-8ce6e6a98a13.png)
 
 ## CIRCUIT DIAGRAM OF ENTIRE SUBSYSTEM
