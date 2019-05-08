@@ -10,10 +10,10 @@ The slits are made of acrylic sheet which has been cut by laser cutting. The hol
 ### INTERACTION ASPECTS
 **|INPUT/OUTPUT UNIT
 -|-
-Energy interaction|-
-Data interaction|-
-Material interaction|-
-Spatial interaction|-
+Energy interaction|0
+Data interaction|0
+Material interaction|1
+Spatial interaction|0
 
 
 ### BILL OF MATERIALS
