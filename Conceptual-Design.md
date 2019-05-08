@@ -25,8 +25,7 @@ Input buttons|Accept buttons
 Collect|Dispense the sorted buttons
 
 ## FUNCTIONAL TREE
-![screenshot 28](https://user-images.githubusercontent.com/47129364/52989170-3855e400-3428-11e9-81f0-7879936ab637.png)
-## GLASS BOX
+![Screenshot (91)](https://user-images.githubusercontent.com/47129364/57357297-3f230600-7190-11e9-9872-7435ddf35a43.png)## GLASS BOX
 ![Screenshot (90)](https://user-images.githubusercontent.com/47129364/57357309-42b68d00-7190-11e9-9fa9-bda95b09d995.png)
 
 ## MORPHOLOGICAL CHART
