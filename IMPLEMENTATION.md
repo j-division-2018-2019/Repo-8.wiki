@@ -19,7 +19,8 @@ S.No.|Name of consumable|Specifications and Quantity
 
 
 #### FLOWCHART:
-![987](https://user-images.githubusercontent.com/47129364/54120422-a7b66680-441d-11e9-97e0-c332adae7af9.png)
+![Screenshot (85)](https://user-images.githubusercontent.com/47129364/57356122-40066880-718d-11e9-80f3-7cfa985e6437.png)
+
 
 #### BILL OF MATERIALS:
 S.No.|Name of consumable|Specifications and quantity
@@ -53,5 +54,4 @@ S.No.|Name of consumable|Specifications and quantity
 
 ## CIRCUIT DIAGRAM OF SUB-SYSTEM
 
-![Screenshot (85)](https://user-images.githubusercontent.com/47129364/57356122-40066880-718d-11e9-80f3-7cfa985e6437.png)
 
