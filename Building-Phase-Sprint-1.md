@@ -10,10 +10,10 @@ The bowl is of plastic. It has an acrylic sheet disc with a hollow sector, fixed
 ### INTERACTION ASPECTS
 **|INPUT/OUTPUT UNIT
 -|-
-Energy interaction|-
-Data interaction|-
-Material interaction|-
-Spatial interaction|-
+Energy interaction|1
+Data interaction|0
+Material interaction|1
+Spatial interaction|1
 
 
 ### BILL OF MATERIALS
