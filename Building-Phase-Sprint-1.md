@@ -19,11 +19,11 @@ Spatial interaction|-
 ### BILL OF MATERIALS
 S.No.|Name of consumable|Specifications and Quantity
 -|-|-
-1|Plastic bowl|diameter:____,height:____  (*1)
-2|Acrylic disc|diameter:_____,angle of sector cut:_____,thickness:3mm  (*1)
-3|Foam disc|diameter:____,diameter of holes:_____  (*1)
-4|Arm|acrylic sheet(6 mm),length:____  (*1)
-5|Stand|cardboard() length:_____ (*1)
+1|Plastic bowl|diameter:20cm  (*1)
+2|Acrylic disc|diameter:20 cm,angle of sector cut:30 deg,thickness:3mm  (*1)
+3|Foam disc|diameter:18cm,diameter of holes:2cm  (*1)
+4|Arm|acrylic sheet(6 mm),length:12cm(*1)
+5|Stand|plywood(10mm) length:20cm (*1)
 6|dc motor|60 rpm (*1)
 
 
