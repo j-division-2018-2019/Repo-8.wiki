@@ -1,7 +1,7 @@
 # SIZE SORTING SLITS
 
 ### FABRICATION PLAN
-The slits are made of acrylic sheet which has been cut by laser cutting. The holes are drilled in the slits such that they have diameter larger than that of small buttons and smaller than that of bigger buttons. The legs are cut during laser cutting such that one is of________ and another is of_____(this is done to provide an appropriate inclination).
+The slits are made of acrylic sheet which has been cut by laser cutting. The holes are drilled in the slits such that they have diameter larger than that of small buttons and smaller than that of bigger buttons. The legs are cut during laser cutting such that one is of 9cm and another is of 5cm(this is done to provide an appropriate inclination).
 
 
 ### 3D MODEL 
@@ -20,7 +20,7 @@ Spatial interaction|-
 
 S.No.|Name of consumable|Specifications and quantity
 -|-|-
-1|Slits|length of central part containing holes:____,length of legs:______  (*2)
-2|Base|cardboard_______
+1|Slits|length of central part containing holes:12cm,length of legs:9cm and 5cm  (*2)
+2|Base|plywood
 
 
