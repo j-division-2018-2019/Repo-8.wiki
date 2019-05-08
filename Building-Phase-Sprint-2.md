@@ -9,10 +9,10 @@ The belt is made of rubber while the stand is made of acrylic sheet. It has a pl
 ### INTERACTION ASPECTS
 **|INPUT/OUTPUT UNIT
 -|-
-Energy interaction|-
-Data interaction|-
-Material interaction|-
-Spatial interaction|-
+Energy interaction|0
+Data interaction|0
+Material interaction|1
+Spatial interaction|1
 
 
 ### BILL OF MATERIALS
