@@ -4,6 +4,7 @@
 ## FLOWCHART OF ENTIRE SUBSYSTEM
 
 ## CIRCUIT DIAGRAM OF ENTIRE SUBSYSTEM
+![Screenshot (84)](https://user-images.githubusercontent.com/47129364/57353208-5dcfcf80-7185-11e9-918a-7fc417bbdd2d.png)
 
 ## BILL OF MATERIALS OF ENTIRE SUBSYSTEM
 S.No.|Name of consumable|Specifications and Quantity
