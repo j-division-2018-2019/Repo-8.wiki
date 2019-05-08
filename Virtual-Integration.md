@@ -5,7 +5,7 @@
 ![789](https://user-images.githubusercontent.com/47129364/57355330-688d6300-718b-11e9-9135-8ce6e6a98a13.png)
 
 ## CIRCUIT DIAGRAM OF ENTIRE SUBSYSTEM
-![Screenshot (85)](https://user-images.githubusercontent.com/47129364/57356122-40066880-718d-11e9-80f3-7cfa985e6437.png)
+
 ## BILL OF MATERIALS OF ENTIRE SUBSYSTEM
 S.No.|Name of consumable|Specifications and Quantity
 -|-|-
