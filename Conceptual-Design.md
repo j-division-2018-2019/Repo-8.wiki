@@ -3,7 +3,7 @@ Design a sorting machine to be used by various tailors ,designers etc that can s
 
 
 ## BLACK BOX REPRESENTATION:
-![screenshot 18](https://user-images.githubusercontent.com/47129364/52972565-4c2a2780-33e1-11e9-823a-693e5a15e9a1.png)
+![Screenshot (90)](https://user-images.githubusercontent.com/47129364/57357309-42b68d00-7190-11e9-9fa9-bda95b09d995.png)
 ## MAIN FUNCTIONS:
 |LIST OF MAIN FUNCTIONS|
 |-|
