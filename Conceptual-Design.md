@@ -3,7 +3,6 @@ Design a sorting machine to be used by various tailors ,designers etc that can s
 
 
 ## BLACK BOX REPRESENTATION:
-![Screenshot (90)](https://user-images.githubusercontent.com/47129364/57357309-42b68d00-7190-11e9-9fa9-bda95b09d995.png)
 ## MAIN FUNCTIONS:
 |LIST OF MAIN FUNCTIONS|
 |-|
@@ -27,7 +26,8 @@ Collect|Dispense the sorted buttons
 ## FUNCTIONAL TREE
 ![screenshot 28](https://user-images.githubusercontent.com/47129364/52989170-3855e400-3428-11e9-81f0-7879936ab637.png)
 ## GLASS BOX
-![screenshot 48](https://user-images.githubusercontent.com/47129364/53486160-fd018800-3aad-11e9-828f-e18564df4afb.png)
+![Screenshot (90)](https://user-images.githubusercontent.com/47129364/57357309-42b68d00-7190-11e9-9fa9-bda95b09d995.png)
+
 ## MORPHOLOGICAL CHART
 ![Screenshot (88)](https://user-images.githubusercontent.com/47129364/57357050-9c6a8780-718f-11e9-9200-93833560715e.png)
 
