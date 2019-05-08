@@ -2,7 +2,7 @@
 ![Screenshot (187)](https://user-images.githubusercontent.com/47129364/57356643-9a53f900-718e-11e9-8676-084ebfdd67ec.png)
 
 ## FLOWCHART OF ENTIRE SUBSYSTEM
-![789](https://user-images.githubusercontent.com/47129364/57355330-688d6300-718b-11e9-9135-8ce6e6a98a13.png)
+![Screenshot (85)](https://user-images.githubusercontent.com/47129364/57356122-40066880-718d-11e9-80f3-7cfa985e6437.png)
 
 ## CIRCUIT DIAGRAM OF ENTIRE SUBSYSTEM
 ![Screenshot (84)](https://user-images.githubusercontent.com/47129364/57356280-abe8d100-718d-11e9-9143-f9d8c0f333a5.png)
