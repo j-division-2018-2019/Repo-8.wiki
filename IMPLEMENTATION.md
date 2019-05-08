@@ -1,8 +1,7 @@
 ## Subsystem 1:
 
 #### 3D MODEL:
-![Screenshot (50)](https://user-images.githubusercontent.com/47129364/54087605-7b95d980-437a-11e9-8748-812219cfe33f.png)
-
+![Screenshot (186)](https://user-images.githubusercontent.com/47129364/57356500-303b5400-718e-11e9-9cea-4b78213115d0.png)
 #### BILL OF MATERIALS:
 S.No.|Name of consumable|Specifications and Quantity
 -|-|-
