@@ -54,6 +54,5 @@ S.No.|Name of consumable|Specifications and quantity
 
 ## CIRCUIT DIAGRAM OF SUB-SYSTEM
 
-![Screenshot (84)](https://user-images.githubusercontent.com/47129364/57355632-139e1c80-718c-11e9-867a-babe52f9f0cb.png)
-
+![Screenshot (85)](https://user-images.githubusercontent.com/47129364/57356122-40066880-718d-11e9-80f3-7cfa985e6437.png)
 
